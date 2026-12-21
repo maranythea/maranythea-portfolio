@@ -79,4 +79,24 @@ export const workItems: WorkItem[] = [
     technologies: ["IT Support", "Data Management", "Troubleshooting"],
     image: "/images/work/it-support.jpg",
   },
+  
+  {
+  id: "reibcv",
+  number: "04",
+  type: "Project",
+  year: "2026",
+  title: "RiebCV",
+  subtitle: "Smart CV & Resume Builder",
+  description:
+    "A web-based CV builder designed for students, graduates, and job seekers to create professional resumes with ease. Supports Khmer and English CV creation with structured information management and AI-assisted content suggestions.",
+  technologies: [
+    "Next.js",
+    "TypeScript",
+    "React",
+    "Tailwind CSS",
+    "AI Integration",
+  ],
+  image: "/images/work/reibcv.jpg",
+  link: "https://marany-riebcv.vercel.app",
+},
 ];

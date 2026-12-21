@@ -48,6 +48,25 @@ const professionalWork = [
 const personalProjects = [
   {
     id: "01",
+    title: "RiebCV",
+    period: "2026",
+    description:
+      "A web-based CV builder designed for students, graduates, and job seekers to create professional resumes with ease.",
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "React",
+      "Tailwind CSS",
+      "AI Integration",
+    ],
+    type: "Web App",
+    status: "Live Demo",
+    github: "https://github.com/MaranyThea/marany-riebcv",
+    link: "https://marany-riebcv.vercel.app",
+  },
+
+  {
+    id: "02",
     title: "FlowBoard",
     period: "2026",
     description:
@@ -68,7 +87,7 @@ const personalProjects = [
     link: "",
   },
   {
-    id: "02",
+    id: "03",
     title: "Personal Portfolio",
     period: "2026",
     description:
@@ -288,42 +307,42 @@ export default function SelectedWork() {
                         {project.title}
                       </h4>
 
-<div className="flex items-center gap-2 shrink-0">
-  {/* GitHub */}
-  {project.github && project.github !== "#" && (
-    <a
-      href={project.github}
-      target="_blank"
-      rel="noopener noreferrer"
-      aria-label={`View ${project.title} on GitHub`}
-      title="View GitHub Repository"
-      className="flex h-9 w-9 items-center justify-center rounded-full border border-white/10 text-white/40 transition-all duration-300 hover:border-[#00B4D8]/50 hover:text-[#00B4D8] hover:bg-white/4"
-    >
-      <GithubIcon size={15} />
-    </a>
-  )}
+                      <div className="flex items-center gap-2 shrink-0">
+                        {/* GitHub */}
+                        {project.github && project.github !== "#" && (
+                          <a
+                            href={project.github}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label={`View ${project.title} on GitHub`}
+                            title="View GitHub Repository"
+                            className="flex h-9 w-9 items-center justify-center rounded-full border border-white/10 text-white/40 transition-all duration-300 hover:border-[#00B4D8]/50 hover:text-[#00B4D8] hover:bg-white/4"
+                          >
+                            <GithubIcon size={15} />
+                          </a>
+                        )}
 
-  {/* Status / Live Demo */}
-  {project.status === "Live Demo" && project.link ? (
-    <a
-      href={project.link}
-      target="_blank"
-      rel="noopener noreferrer"
-      aria-label={`Open live demo for ${project.title}`}
-      title="Open Live Demo"
-      className="flex h-9 items-center justify-center rounded-full border border-white/10 px-3 text-[11px] font-medium text-white/40 transition-all duration-300 hover:border-[#00B4D8]/50 hover:text-[#00B4D8] hover:bg-[#00B4D8]/10"
-    >
-      {project.status}
-    </a>
-  ) : (
-    <span
-      className="flex h-9 items-center justify-center rounded-full border border-white/10 px-3 text-[11px] font-medium text-white/30"
-      title="Project in progress"
-    >
-      {project.status}
-    </span>
-  )}
-</div>
+                        {/* Status / Live Demo */}
+                        {project.status === "Live Demo" && project.link ? (
+                          <a
+                            href={project.link}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label={`Open live demo for ${project.title}`}
+                            title="Open Live Demo"
+                            className="flex h-9 items-center justify-center rounded-full border border-white/10 px-3 text-[11px] font-medium text-white/40 transition-all duration-300 hover:border-[#00B4D8]/50 hover:text-[#00B4D8] hover:bg-[#00B4D8]/10"
+                          >
+                            {project.status}
+                          </a>
+                        ) : (
+                          <span
+                            className="flex h-9 items-center justify-center rounded-full border border-white/10 px-3 text-[11px] font-medium text-white/30"
+                            title="Project in progress"
+                          >
+                            {project.status}
+                          </span>
+                        )}
+                      </div>
                     </div>
 
                     {/* Description */}
