@@ -311,7 +311,7 @@ export default function Hero() {
                          duration-500"
             >
               <Image
-                src="/images/MaranyThea_Profile.jpeg"
+                src="/images/MaranyThea_Profile2.PNG"
                 alt="Marany Thea"
                 fill
                 sizes="(max-width: 640px) 256px, (max-width: 1024px) 320px, 384px"
