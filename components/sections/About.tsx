@@ -255,7 +255,7 @@ export default function About() {
                 ================================================== */}
 
                 <a
-                  href="/pdf/MaranyThea_FullStack_Developer.pdf"
+                  href="/pdf/MaranyThea_CV.pdf"
                   download
                   className="
                     group/button
